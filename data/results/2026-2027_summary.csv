@@ -1,4 +1,4 @@
 week,played,correct,accuracy,home_baseline
 10,10,5,0.5,0.6
-12,4,2,0.5,0.5
-Season,14,7,0.5,0.5714285714285714
+12,10,5,0.5,0.2
+Season,20,10,0.5,0.4
